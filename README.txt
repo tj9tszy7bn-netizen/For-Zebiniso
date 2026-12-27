@@ -1,1 +1,0 @@
-GitHub Pages: index.html faylini repozitoriyga yuklang. Fon musiqasi uchun alohida ruxsatli audio faylni love-story.mp3 nomida shu papkaga joylang. Audio fayl arxivga kiritilmagan. Shaxsiy suratlar ochiq repozitoriyda hammaga ko‘rinadi.
